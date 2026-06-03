@@ -1,0 +1,15 @@
+{
+  "name": "バズ ビューティー［BUZZ BEAUTY］",
+  "short_name": "バズ ビューティー",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff4f8",
+  "theme_color": "#b5476f",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

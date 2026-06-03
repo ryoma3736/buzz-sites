@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>バズ グルメ［BUZZ GOURMET］- </title>
+<meta name="description" content="バズ グルメ（BUZZ GOURMET）。undefined。エリア・ジャンル・気分から動画で飲食店を探せるグルメポータル。">
+<meta property="og:title" content="バズ グルメ［BUZZ GOURMET］">
+<meta property="og:description" content="バズ グルメ（BUZZ GOURMET）。undefined。エリア・ジャンル・気分から動画で飲食店を探せるグルメポータル。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#E8C900">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Yusei+Magic&family=Rampart+One&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent:#E8C900;--accent-ink:#1a1700;--orange:#ff7d1a;--orange2:#ff9e2c;--cream:#fff7df;--tan:#B69E84;--green:#3bb24a;--ink:#1b1b1b;--dark:#141414;}</style>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">コンテンツへスキップ</a>
+<header class="hdr">
+  <a class="logo" href="#top" aria-label="バズ グルメ トップ">
+    <span class="logo__cam"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h11a2 2 0 0 1 2 2v2.2l4-2.4v8.4l-4-2.4V16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"/></svg></span>
+    <span class="logo__txt"><b>バズ</b><b>グルメ</b></span>
+    <small>BUZZ GOURMET</small></a>
+  <form class="hdr__search" role="search" onsubmit="return false">
+    <input class="hdr__kw" type="text" name="search_keywords" placeholder="店舗名,市区町村,駅名 etc." aria-label="キーワード(店舗名・地名・駅名)">
+    <span class="hdr__andor"><label><input type="radio" name="ao" checked> and</label><label><input type="radio" name="ao"> or</label></span>
+    <span class="hdr__sel"><select name="search_cat1" aria-label="エリアから選ぶ"><option>エリアから選ぶ</option><option>Reset</option><optgroup label="北海道"><option>札幌</option><option>函館</option><option>その他</option></optgroup><optgroup label="東北"><option>青森県</option><option>宮城県</option><option>福島県</option></optgroup><optgroup label="関東"><option>東京</option><option>神奈川県</option><option>埼玉県</option><option>千葉県</option></optgroup><optgroup label="東海"><option>愛知県</option><option>静岡県</option><option>岐阜県</option></optgroup><optgroup label="近畿"><option>大阪</option><option>京都府</option><option>兵庫県</option></optgroup><optgroup label="中国・四国"><option>広島県</option><option>岡山県</option><option>香川県</option><option>愛媛県</option></optgroup><optgroup label="九州・沖縄"><option>福岡県</option><option>熊本県</option><option>鹿児島県</option><option>沖縄県</option></optgroup></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+    <span class="hdr__sel"><select name="search_cat2" aria-label="ジャンルから選ぶ"><option>ジャンルから選ぶ</option><option>Reset</option><option>和食</option><option>寿司</option><option>ラーメン</option><option>焼肉</option><option>居酒屋</option><option>カフェ・喫茶</option><option>イタリアン</option><option>中華</option><option>スイーツ</option><option>バー</option><option>パン</option><option>定食</option></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+    <span class="hdr__sel"><select name="search_cat3" aria-label="今の気分から選ぶ"><option>今の気分は？から選ぶ</option><option>Reset</option><option>静かな空間が好き</option><option>接待・会食に</option><option>わいわいした空間</option><option>一人呑みしたい</option><option>健康食が食べたい</option><option>映え写真を撮りたい</option><option>記念日で使いたい</option><option>家族で行きたい</option><option>個室でゆっくり</option><option>コスパ重視</option><option>サクッと一杯</option><option>がっつり食べたい</option><option>海の幸を</option><option>ランチでも</option></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+    <button class="hdr__go" type="submit" data-act="search" aria-label="検索する"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.4-3.4"/></svg></button>
+  </form>
+  <a class="hdr__locate" href="#" data-act="locate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg><span>現在地検索</span></a>
+  <div class="hdr__icons">
+    <button class="hdr__ic hdr__ic--search" data-act="search" aria-label="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.4-3.4"/></svg></button>
+    <button class="hdr__ic hdr__ic--locate" data-act="locate" aria-label="現在地からさがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg></button>
+  </div>
+</header>
+<section class="hero" aria-label="メインビジュアル">
+  <h1 class="sr-only">バズ グルメ（BUZZ GOURMET）ぜんぶ動画で。 PVで探す、今日のグルメ</h1>
+  <img class="hero__bg" src="assets/photos/ramen-000.jpg" width="900" height="675" alt="" aria-hidden="true" fetchpriority="high">
+  <div class="hero__scrim" aria-hidden="true"></div>
+  <div class="hero__title" style="background-image:url('assets/photos/yakiniku-008.jpg')" aria-hidden="true">ぜんぶ動画で。</div>
+  <p class="hero__sub">PVで探す、今日のグルメ</p>
+</section>
+<div class="strip" aria-hidden="true"><div class="strip__track"><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span></div></div>
+<main id="main">
+<section class="section section--cream" aria-labelledby="h-pop">
+  <div class="wrap"><h2 class="mhead" id="h-pop" aria-label="人気の動画は？">
+    <svg viewBox="0 0 684 168" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><filter id="rh0" x="-6%" y="-14%" width="112%" height="134%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></defs>
+      <path d="M96 140 C239 125 342 151 438 138 S602 149 602 135" fill="none" stroke="#ff7d1a" stroke-width="9" stroke-linecap="round" opacity=".95"/>
+      <text x="342" y="104" text-anchor="middle" letter-spacing="12" filter="url(#rh0)" fill="#1b1b1b" font-family="'Yusei Magic','Hiragino Maru Gothic ProN',sans-serif"><tspan font-size="66" rotate="-3" dy="0">人</tspan><tspan font-size="78" rotate="2" dy="-4">気</tspan><tspan font-size="62" rotate="-2" dy="3">の</tspan><tspan font-size="74" rotate="3" dy="-3">動</tspan><tspan font-size="68" rotate="-2" dy="4">画</tspan><tspan font-size="76" rotate="2" dy="-3">は</tspan><tspan dx="12" dy="3" fill="#3bb24a" font-size="86">？</tspan></text>
+    </svg></h2></div>
+  <div class="rail">
+    <button class="rail__nav prev" aria-label="前へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+    <div class="rail__track"><a class="vcard" href="#" data-demo aria-label="麺屋 そらき（札幌）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/ramen-001.jpg" width="900" height="654" alt="深夜の濃厚味噌 / 麺屋 そらき" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 12.4万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">麺屋 そらき</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="鮨 はまゆう（東京）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/sushi-004.jpg" width="900" height="602" alt="大将おまかせ握り / 鮨 はまゆう" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 9.8万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">鮨 はまゆう</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="炭火焼 とおか（大阪）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/yakiniku-009.jpg" width="900" height="598" alt="希少部位の炭火焼 / 炭火焼 とおか" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 21.0万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">炭火焼 とおか</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="Pâtisserie Miel（横浜）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/dessert-020.jpg" width="900" height="900" alt="生チョコタルト / Pâtisserie Miel" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 7.2万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">Pâtisserie Miel</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="Café Lumi（京都）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/coffee-024.jpg" width="900" height="666" alt="限定ラテアート / Café Lumi" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 5.5万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">Café Lumi</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="海鮮処 なぎさ（福岡）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/seafood-040.jpg" width="900" height="675" alt="海鮮こぼれ丼 / 海鮮処 なぎさ" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 15.3万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">海鮮処 なぎさ</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="香食堂 タビ（名古屋）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/curry-028.jpg" width="900" height="675" alt="スパイスカレー / 香食堂 タビ" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 6.1万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">香食堂 タビ</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="Trattoria Sole（仙台）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/pizza-032.jpg" width="900" height="597" alt="窯焼きピッツァ / Trattoria Sole" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 4.4万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">Trattoria Sole</span><span class="vcard__more">MORE</span></div>
+  </a></div>
+    <button class="rail__nav next" aria-label="次へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+</section>
+<section class="section mood" aria-labelledby="h-mood">
+  <div class="wrap"><h2 class="mhead" id="h-mood" aria-label="今の気分は？">
+    <svg viewBox="0 0 597 168" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><filter id="rh1" x="-6%" y="-14%" width="112%" height="134%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="18" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></defs>
+      <path d="M84 140 C209 125 299 151 382 138 S525 149 525 135" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".95"/>
+      <text x="298.5" y="104" text-anchor="middle" letter-spacing="12" filter="url(#rh1)" fill="#2a1800" font-family="'Yusei Magic','Hiragino Maru Gothic ProN',sans-serif"><tspan font-size="66" rotate="-3" dy="0">今</tspan><tspan font-size="78" rotate="2" dy="-4">の</tspan><tspan font-size="62" rotate="-2" dy="3">気</tspan><tspan font-size="74" rotate="3" dy="-3">分</tspan><tspan font-size="68" rotate="-2" dy="4">は</tspan><tspan dx="12" dy="-4" fill="#3bb24a" font-size="86">？</tspan></text>
+    </svg></h2><div class="mood__grid"><a class="scene" href="#" data-demo aria-label="今の気分: 静かな空間が好き のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/coffee-025.jpg" width="900" height="768" alt="静かな空間が好き" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#c0612a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">QUIET</text>
+  </svg></span>
+    <span class="scene__ja">静かな空間が好き</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 接待・会食に のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/sushi-005.jpg" width="900" height="602" alt="接待・会食に" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#9e3b34"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">BUSINESS</text>
+  </svg></span>
+    <span class="scene__ja">接待・会食に</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: わいわいした空間 のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/yakiniku-010.jpg" width="900" height="598" alt="わいわいした空間" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#5e7a44"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">LIVELY</text>
+  </svg></span>
+    <span class="scene__ja">わいわいした空間</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 一人呑みしたい のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/cocktail-048.jpg" width="900" height="505" alt="一人呑みしたい" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#c79a3a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">SOLO</text>
+  </svg></span>
+    <span class="scene__ja">一人呑みしたい</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 健康食が食べたい のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/teishoku-044.jpg" width="900" height="477" alt="健康食が食べたい" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#3f7d77"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">HEALTHY</text>
+  </svg></span>
+    <span class="scene__ja">健康食が食べたい</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 映え写真を撮りたい のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/parfait-072.jpg" width="900" height="597" alt="映え写真を撮りたい" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#b5702a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">PHOTOGENIC</text>
+  </svg></span>
+    <span class="scene__ja">映え写真を撮りたい</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 記念日で使いたい のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/steak-076.jpg" width="900" height="675" alt="記念日で使いたい" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#c0612a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">ANNIVERSARY</text>
+  </svg></span>
+    <span class="scene__ja">記念日で使いたい</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 家族で行きたい のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/pizza-033.jpg" width="900" height="596" alt="家族で行きたい" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#9e3b34"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">FAMILY</text>
+  </svg></span>
+    <span class="scene__ja">家族で行きたい</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 個室でゆっくり のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/sashimi-064.jpg" width="900" height="675" alt="個室でゆっくり" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#5e7a44"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">PRIVATE</text>
+  </svg></span>
+    <span class="scene__ja">個室でゆっくり</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: コスパ重視 のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/ramen-002.jpg" width="900" height="630" alt="コスパ重視" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#c79a3a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">VALUE</text>
+  </svg></span>
+    <span class="scene__ja">コスパ重視</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: サクッと一杯 のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/izakaya-012.jpg" width="900" height="675" alt="サクッと一杯" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#3f7d77"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">QUICK</text>
+  </svg></span>
+    <span class="scene__ja">サクッと一杯</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: がっつり食べたい のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/hamburger-056.jpg" width="900" height="675" alt="がっつり食べたい" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#b5702a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">HEARTY</text>
+  </svg></span>
+    <span class="scene__ja">がっつり食べたい</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 海の幸を のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/seafood-041.jpg" width="900" height="675" alt="海の幸を" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#c0612a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">SEAFOOD</text>
+  </svg></span>
+    <span class="scene__ja">海の幸を</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: ランチでも のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/curry-029.jpg" width="900" height="675" alt="ランチでも" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#9e3b34"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">LUNCH</text>
+  </svg></span>
+    <span class="scene__ja">ランチでも</span></a></div></div>
+</section>
+<section class="section section--cream" aria-labelledby="h-genre">
+  <div class="wrap"><h2 class="mhead" id="h-genre" aria-label="好きなジャンルは？">
+    <svg viewBox="0 0 841 168" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><filter id="rh2" x="-6%" y="-14%" width="112%" height="134%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="27" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></defs>
+      <path d="M118 140 C294 125 421 151 538 138 S740 149 740 135" fill="none" stroke="#ff7d1a" stroke-width="9" stroke-linecap="round" opacity=".95"/>
+      <text x="420.5" y="104" text-anchor="middle" letter-spacing="12" filter="url(#rh2)" fill="#1b1b1b" font-family="'Yusei Magic','Hiragino Maru Gothic ProN',sans-serif"><tspan font-size="66" rotate="-3" dy="0">好</tspan><tspan font-size="78" rotate="2" dy="-4">き</tspan><tspan font-size="62" rotate="-2" dy="3">な</tspan><tspan font-size="74" rotate="3" dy="-3">ジ</tspan><tspan font-size="68" rotate="-2" dy="4">ャ</tspan><tspan font-size="76" rotate="2" dy="-3">ン</tspan><tspan font-size="64" rotate="-3" dy="2">ル</tspan><tspan font-size="72" rotate="2" dy="-4">は</tspan><tspan dx="12" dy="4" fill="#3bb24a" font-size="86">？</tspan></text>
+    </svg></h2></div>
+  <div class="rail">
+    <button class="rail__nav prev" aria-label="前へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+    <div class="rail__track"><a class="gtile" href="#" data-demo aria-label="和食 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/sashimi-065.jpg" width="900" height="675" alt="和食" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">和食</span></a>
+<a class="gtile" href="#" data-demo aria-label="寿司 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/sushi-006.jpg" width="900" height="598" alt="寿司" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">寿司</span></a>
+<a class="gtile" href="#" data-demo aria-label="ラーメン のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/ramen-003.jpg" width="900" height="675" alt="ラーメン" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">ラーメン</span></a>
+<a class="gtile" href="#" data-demo aria-label="焼肉 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/yakiniku-011.jpg" width="900" height="675" alt="焼肉" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">焼肉</span></a>
+<a class="gtile" href="#" data-demo aria-label="居酒屋 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/izakaya-013.jpg" width="900" height="675" alt="居酒屋" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">居酒屋</span></a>
+<a class="gtile" href="#" data-demo aria-label="カフェ・喫茶 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/coffee-026.jpg" width="900" height="673" alt="カフェ・喫茶" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">カフェ・喫茶</span></a>
+<a class="gtile" href="#" data-demo aria-label="イタリアン のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/pizza-034.jpg" width="900" height="675" alt="イタリアン" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">イタリアン</span></a>
+<a class="gtile" href="#" data-demo aria-label="中華 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/curry-030.jpg" width="900" height="675" alt="中華" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">中華</span></a>
+<a class="gtile" href="#" data-demo aria-label="スイーツ のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/dessert-021.jpg" width="900" height="900" alt="スイーツ" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">スイーツ</span></a>
+<a class="gtile" href="#" data-demo aria-label="バー のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/cocktail-049.jpg" width="900" height="647" alt="バー" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">バー</span></a>
+<a class="gtile" href="#" data-demo aria-label="パン のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/bakery-052.jpg" width="900" height="675" alt="パン" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">パン</span></a>
+<a class="gtile" href="#" data-demo aria-label="定食 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/teishoku-045.jpg" width="900" height="675" alt="定食" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">定食</span></a></div>
+    <button class="rail__nav next" aria-label="次へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+</section>
+<section class="section news" aria-labelledby="h-news">
+  <div class="wrap"><h2 class="mhead" id="h-news" aria-label="バズグル NEWS？">
+    <svg viewBox="0 0 917 168" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><filter id="rh3" x="-6%" y="-14%" width="112%" height="134%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="36" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></defs>
+      <path d="M128 140 C321 125 459 151 587 138 S807 149 807 135" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".95"/>
+      <text x="458.5" y="104" text-anchor="middle" letter-spacing="12" filter="url(#rh3)" fill="#2a1800" font-family="'Yusei Magic','Hiragino Maru Gothic ProN',sans-serif"><tspan font-size="66" rotate="-3" dy="0">バ</tspan><tspan font-size="78" rotate="2" dy="-4">ズ</tspan><tspan font-size="62" rotate="-2" dy="3">グ</tspan><tspan font-size="74" rotate="3" dy="-3">ル</tspan><tspan font-size="68" rotate="-2" dy="4"> </tspan><tspan font-size="76" rotate="2" dy="-3">N</tspan><tspan font-size="64" rotate="-3" dy="2">E</tspan><tspan font-size="72" rotate="2" dy="-4">W</tspan><tspan font-size="66" rotate="-3" dy="0">S</tspan><tspan dx="12" dy="0" fill="#3bb24a" font-size="86">？</tspan></text>
+    </svg></h2><div class="news__grid"><a class="ncard" href="#" data-demo aria-label="NEWS: ビーガンボウルの魅力">
+    <span class="ncard__media"><img src="assets/photos/teishoku-046.jpg" width="900" height="675" alt="ビーガンボウル" loading="lazy" decoding="async"><span class="ncard__news">NEWS</span></span>
+    <span class="ncard__tag" style="background:#3bb24a">新作</span>
+    <span class="ncard__title">【ビーガンボウル】の魅力</span></a>
+<a class="ncard" href="#" data-demo aria-label="NEWS: フュージョン寿司の新潮流">
+    <span class="ncard__media"><img src="assets/photos/sushi-007.jpg" width="900" height="675" alt="フュージョン寿司" loading="lazy" decoding="async"><span class="ncard__news">NEWS</span></span>
+    <span class="ncard__tag" style="background:#e8734a">進化</span>
+    <span class="ncard__title">【フュージョン寿司】の新潮流</span></a>
+<a class="ncard" href="#" data-demo aria-label="NEWS: ダルゴナ風ラテおうちカフェ">
+    <span class="ncard__media"><img src="assets/photos/coffee-027.jpg" width="900" height="600" alt="ダルゴナ風ラテ" loading="lazy" decoding="async"><span class="ncard__news">NEWS</span></span>
+    <span class="ncard__tag" style="background:#2856a3">話題</span>
+    <span class="ncard__title">【ダルゴナ風ラテ】おうちカフェ</span></a>
+<a class="ncard" href="#" data-demo aria-label="NEWS: スーパーフード活用術">
+    <span class="ncard__media"><img src="assets/photos/parfait-073.jpg" width="900" height="675" alt="スーパーフード" loading="lazy" decoding="async"><span class="ncard__news">NEWS</span></span>
+    <span class="ncard__tag" style="background:#2a9d8f">健康</span>
+    <span class="ncard__title">【スーパーフード】活用術</span></a></div></div>
+</section>
+<section class="section section--pink" aria-labelledby="h-post">
+  <div class="wrap"><h2 class="mhead" id="h-post" aria-label="好きな投稿はどれ？">
+    <svg viewBox="0 0 841 168" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><filter id="rh4" x="-6%" y="-14%" width="112%" height="134%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="45" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></defs>
+      <path d="M118 140 C294 125 421 151 538 138 S740 149 740 135" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".95"/>
+      <text x="420.5" y="104" text-anchor="middle" letter-spacing="12" filter="url(#rh4)" fill="#7a1840" font-family="'Yusei Magic','Hiragino Maru Gothic ProN',sans-serif"><tspan font-size="66" rotate="-3" dy="0">好</tspan><tspan font-size="78" rotate="2" dy="-4">き</tspan><tspan font-size="62" rotate="-2" dy="3">な</tspan><tspan font-size="74" rotate="3" dy="-3">投</tspan><tspan font-size="68" rotate="-2" dy="4">稿</tspan><tspan font-size="76" rotate="2" dy="-3">は</tspan><tspan font-size="64" rotate="-3" dy="2">ど</tspan><tspan font-size="72" rotate="2" dy="-4">れ</tspan><tspan dx="12" dy="4" fill="#e8734a" font-size="86">？</tspan></text>
+    </svg></h2></div>
+  <div class="rail">
+    <button class="rail__nav prev" aria-label="前へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+    <div class="rail__track"><a class="post" href="#" data-demo aria-label="札幌の投稿を見る">
+    <span class="post__media"><img src="assets/photos/ramen-000.jpg" width="900" height="675" alt="札幌 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">SAPPORO</span><span class="post__ja">札幌の人気投稿</span></span></a>
+<a class="post" href="#" data-demo aria-label="東京の投稿を見る">
+    <span class="post__media"><img src="assets/photos/sushi-004.jpg" width="900" height="602" alt="東京 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">TOKYO</span><span class="post__ja">東京の人気投稿</span></span></a>
+<a class="post" href="#" data-demo aria-label="横浜の投稿を見る">
+    <span class="post__media"><img src="assets/photos/yakiniku-008.jpg" width="900" height="900" alt="横浜 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">YOKOHAMA</span><span class="post__ja">横浜の人気投稿</span></span></a>
+<a class="post" href="#" data-demo aria-label="名古屋の投稿を見る">
+    <span class="post__media"><img src="assets/photos/dessert-022.jpg" width="900" height="900" alt="名古屋 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">NAGOYA</span><span class="post__ja">名古屋の人気投稿</span></span></a>
+<a class="post" href="#" data-demo aria-label="大阪の投稿を見る">
+    <span class="post__media"><img src="assets/photos/coffee-024.jpg" width="900" height="666" alt="大阪 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">OSAKA</span><span class="post__ja">大阪の人気投稿</span></span></a>
+<a class="post" href="#" data-demo aria-label="福岡の投稿を見る">
+    <span class="post__media"><img src="assets/photos/seafood-042.jpg" width="900" height="675" alt="福岡 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">FUKUOKA</span><span class="post__ja">福岡の人気投稿</span></span></a></div>
+    <button class="rail__nav next" aria-label="次へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+</section>
+<section class="section section--dark insta" aria-labelledby="h-insta">
+  <div class="wrap"><h2 class="insta__head" id="h-insta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg><span>Instagram</span><b>@buzz_gourmet</b></h2>
+  <div class="insta__grid"><a href="#" data-demo aria-label="Instagram 投稿 1"><img src="assets/photos/dessert-023.jpg" width="900" height="900" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 2"><img src="assets/photos/ramen-001.jpg" width="900" height="654" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 3"><img src="assets/photos/sushi-005.jpg" width="900" height="602" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 4"><img src="assets/photos/coffee-025.jpg" width="900" height="768" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 5"><img src="assets/photos/yakiniku-009.jpg" width="900" height="598" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 6"><img src="assets/photos/parfait-074.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 7"><img src="assets/photos/seafood-043.jpg" width="900" height="600" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 8"><img src="assets/photos/bakery-053.jpg" width="900" height="600" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 9"><img src="assets/photos/pizza-035.jpg" width="900" height="539" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 10"><img src="assets/photos/curry-031.jpg" width="900" height="602" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 11"><img src="assets/photos/steak-077.jpg" width="900" height="600" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 12"><img src="assets/photos/sashimi-066.jpg" width="900" height="600" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a></div></div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot__main">
+    <div class="foot__brand"><span class="logo logo--foot"><span class="logo__txt"><b>バズ</b><b>グルメ</b></span></span>
+      <p>。エリア・ジャンル・気分から、動画で“食べたい”が見つかるグルメポータル。</p></div>
+    <nav class="foot__nav" aria-label="フッターナビゲーション" style="display:contents"><div class="foot__col"><h4>バズ グルメについて</h4>
+    <ul><li><a href="#">サイト紹介</a></li><li><a href="#">掲載をご希望の方へ</a></li><li><a href="#">運営会社</a></li><li><a href="#">よくある質問</a></li></ul></div>
+<div class="foot__col"><h4>さがす</h4>
+    <ul><li><a href="#">エリアから</a></li><li><a href="#">ジャンルから</a></li><li><a href="#">今の気分から</a></li><li><a href="#">人気の動画</a></li></ul></div>
+<div class="foot__col"><h4>サポート</h4>
+    <ul><li><a href="#">利用規約</a></li><li><a href="#">プライバシーポリシー</a></li><li><a href="#">お問い合わせ</a></li></ul></div></nav>
+  </div>
+  <a class="foot__top" href="#top">PAGE TOP ▲</a>
+  <div class="foot__bar">© 2026 BUZZ GOURMET (demo). クリーンルーム再現・架空データ。</div>
+</footer>
+<button class="totop" aria-label="ページ上部へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 6-6 6 6"/></svg></button>
+<script src="app.js" defer></script>
+</body>
+</html>

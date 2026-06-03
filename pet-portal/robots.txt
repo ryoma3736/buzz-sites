@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ryoma3736.github.io/buzz-sites/pet-portal/sitemap.xml

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BUZZ サイト集 — SALES AGENCY 8サイト デモ</title>
+<meta name="description" content="バズ系ポータル/動画PRの8サイト（グルメ/美容/ペット/スポーツ × ポータル/動画PR）デモ集。共通テンプレ＋業界別アクセント色・語彙・写真。クリーンルーム再現・架空データ。">
+<meta name="theme-color" content="#141414">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yusei+Magic&family=Rampart+One&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;}
+body{font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;color:#fff;background:#141414;line-height:1.6;}
+.hero{padding:clamp(48px,9vw,110px) 20px 0;text-align:center;background:radial-gradient(130% 90% at 50% 0%,#2a2a2a 0%,#141414 70%);}
+.hero .logo{font-family:"Rampart One",sans-serif;font-size:clamp(34px,7vw,76px);line-height:1;letter-spacing:.02em;}
+.hero .logo b{display:inline-block;}
+.hero .logo .y{color:#E8C900;}.hero .logo .p{color:#e94f87;}.hero .logo .t{color:#2fb6a8;}.hero .logo .b{color:#1f7ae0;}
+.hero p{margin:1.2em auto 0;max-width:42em;color:#cfcfcf;font-size:clamp(13px,1.6vw,17px);}
+.hero .tag{display:inline-block;margin-top:1.4em;background:#E8C900;color:#1a1700;font-weight:800;font-size:12px;padding:5px 16px;border-radius:999px;}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(34px,6vw,72px) 20px 90px;}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.card{position:relative;display:block;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;aspect-ratio:3/4;
+  box-shadow:0 10px 26px rgba(0,0,0,.4);transition:transform .18s,box-shadow .18s;background:#222;}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(0,0,0,.55);}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.78;transition:transform .4s;}
+.card:hover img{transform:scale(1.06);}
+.card .ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;
+  background:linear-gradient(to top,rgba(0,0,0,.86) 0%,rgba(0,0,0,.05) 62%);}
+.card .type{align-self:flex-start;font-weight:800;font-size:11px;padding:3px 11px;border-radius:999px;color:#fff;margin-bottom:auto;}
+.card .name{font-family:"Yusei Magic",sans-serif;font-size:clamp(18px,2.1vw,24px);line-height:1.25;}
+.card .en{font-size:11px;letter-spacing:.14em;opacity:.85;margin-top:3px;}
+.card .bar{height:6px;width:100%;}
+footer{text-align:center;color:#8a8a8a;font-size:12px;padding:0 20px 50px;}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:480px){.grid{grid-template-columns:1fr 1fr;gap:12px;}.hero .logo{font-size:38px;}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="logo"><b class="y">バズ</b><b class="p">系</b> <b class="t">サイト</b><b class="b">集</b></div>
+  <p>SALES AGENCY 向け 8サイトのデモ集。<br>4業界（グルメ／美容／ペット／スポーツ）× ｛ポータル／動画PR｝を<strong>共通テンプレ＋業界別のアクセント色・語彙・写真</strong>で展開。</p>
+  <span class="tag">クリーンルーム再現・架空データ・CC写真</span>
+</header>
+<main class="wrap">
+  <div class="grid">
+    <a class="card" href="./gourmet-portal/" style="--c:#E8C900"><img src="./gourmet-portal/assets/photos/bakery-052.jpg" alt="グルメ ポータル" loading="lazy"><span class="ov"><span class="type" style="background:#E8C900;color:#1a1700">ポータル</span><span class="name">バズ グルメ</span><span class="en">GOURMET PORTAL</span></span><span class="bar" style="background:#E8C900"></span></a>
+    <a class="card" href="./gourmet-pr/" style="--c:#E8732A"><img src="./gourmet-pr/assets/photos/cocktail-049.jpg" alt="グルメ 動画PR" loading="lazy"><span class="ov"><span class="type" style="background:#E8732A">動画PR</span><span class="name">バズ グルメ PR</span><span class="en">GOURMET PR</span></span><span class="bar" style="background:#E8732A"></span></a>
+    <a class="card" href="./beauty-portal/" style="--c:#e94f87"><img src="./beauty-portal/assets/photos/barber-030.jpg" alt="美容 ポータル" loading="lazy"><span class="ov"><span class="type" style="background:#e94f87">ポータル</span><span class="name">バズ ビューティー</span><span class="en">BEAUTY PORTAL</span></span><span class="bar" style="background:#e94f87"></span></a>
+    <a class="card" href="./beauty-pr/" style="--c:#b5476f"><img src="./beauty-pr/assets/photos/beauty-040.jpg" alt="美容 動画PR" loading="lazy"><span class="ov"><span class="type" style="background:#b5476f">動画PR</span><span class="name">バズ ビューティー PR</span><span class="en">BEAUTY PR</span></span><span class="bar" style="background:#b5476f"></span></a>
+    <a class="card" href="./pet-portal/" style="--c:#2fb6a8"><img src="./pet-portal/assets/photos/animalhospital-053.jpg" alt="ペット ポータル" loading="lazy"><span class="ov"><span class="type" style="background:#2fb6a8">ポータル</span><span class="name">バズ ペット</span><span class="en">PET PORTAL</span></span><span class="bar" style="background:#2fb6a8"></span></a>
+    <a class="card" href="./pet-pr/" style="--c:#1f8a7f"><img src="./pet-pr/assets/photos/aquarium-038.jpg" alt="ペット 動画PR" loading="lazy"><span class="ov"><span class="type" style="background:#1f8a7f">動画PR</span><span class="name">バズ ペット PR</span><span class="en">PET PR</span></span><span class="bar" style="background:#1f8a7f"></span></a>
+    <a class="card" href="./sports-portal/" style="--c:#1f7ae0"><img src="./sports-portal/assets/photos/basketball-045.jpg" alt="スポーツ ポータル" loading="lazy"><span class="ov"><span class="type" style="background:#1f7ae0">ポータル</span><span class="name">バズ スポーツ</span><span class="en">SPORTS PORTAL</span></span><span class="bar" style="background:#1f7ae0"></span></a>
+    <a class="card" href="./sports-pr/" style="--c:#ff5a1f"><img src="./sports-pr/assets/photos/boxing-015.jpg" alt="スポーツ 動画PR" loading="lazy"><span class="ov"><span class="type" style="background:#ff5a1f">動画PR</span><span class="name">バズ スポーツ PR</span><span class="en">SPORTS PR</span></span><span class="bar" style="background:#ff5a1f"></span></a>
+  </div>
+</main>
+<footer>© 2026 BUZZ sites (demo). 全て架空ブランド・架空データ。写真は Openverse の CC ライセンス素材。実在サイトの素材は不使用（クリーンルーム）。</footer>
+</body>
+</html>

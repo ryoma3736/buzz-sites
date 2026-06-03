@@ -1,0 +1,15 @@
+{
+  "name": "バズ ペット［BUZZ PET］",
+  "short_name": "バズ ペット",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1fbf8",
+  "theme_color": "#1f8a7f",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

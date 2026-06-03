@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>バズ ペット［BUZZ PET］- </title>
+<meta name="description" content="バズ ペット（BUZZ PET）。undefined。エリア・ジャンル・気分から動画で飲食店を探せるグルメポータル。">
+<meta property="og:title" content="バズ ペット［BUZZ PET］">
+<meta property="og:description" content="バズ ペット（BUZZ PET）。undefined。エリア・ジャンル・気分から動画で飲食店を探せるグルメポータル。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f8a7f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Yusei+Magic&family=Rampart+One&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent:#1f8a7f;--accent-ink:#06302c;--orange:#ffb24d;--orange2:#ffc777;--cream:#f1fbf8;--tan:#9ec7bf;--green:#3bb24a;--ink:#1b1b1b;--dark:#0f1a18;}</style>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">コンテンツへスキップ</a>
+<header class="hdr">
+  <a class="logo" href="#top" aria-label="バズ ペット トップ">
+    <span class="logo__cam"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h11a2 2 0 0 1 2 2v2.2l4-2.4v8.4l-4-2.4V16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"/></svg></span>
+    <span class="logo__txt"><b>バズ</b><b>ペット</b></span>
+    <small>BUZZ PET</small></a>
+  <form class="hdr__search" role="search" onsubmit="return false">
+    <input class="hdr__kw" type="text" name="search_keywords" placeholder="店名,市区町村,駅名 etc." aria-label="キーワード(店舗名・地名・駅名)">
+    <span class="hdr__andor"><label><input type="radio" name="ao" checked> and</label><label><input type="radio" name="ao"> or</label></span>
+    <span class="hdr__sel"><select name="search_cat1" aria-label="エリアから選ぶ"><option>エリアから選ぶ</option><option>Reset</option><optgroup label="北海道"><option>札幌</option><option>函館</option><option>その他</option></optgroup><optgroup label="東北"><option>青森県</option><option>宮城県</option><option>福島県</option></optgroup><optgroup label="関東"><option>東京</option><option>神奈川県</option><option>埼玉県</option><option>千葉県</option></optgroup><optgroup label="東海"><option>愛知県</option><option>静岡県</option><option>岐阜県</option></optgroup><optgroup label="近畿"><option>大阪</option><option>京都府</option><option>兵庫県</option></optgroup><optgroup label="中国・四国"><option>広島県</option><option>岡山県</option><option>香川県</option><option>愛媛県</option></optgroup><optgroup label="九州・沖縄"><option>福岡県</option><option>熊本県</option><option>鹿児島県</option><option>沖縄県</option></optgroup></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+    <span class="hdr__sel"><select name="search_cat2" aria-label="ジャンルから選ぶ"><option>ジャンルから選ぶ</option><option>Reset</option><option>トリミング</option><option>動物病院</option><option>ペットホテル</option><option>ドッグカフェ</option><option>ペットショップ</option><option>しつけ教室</option><option>猫カフェ</option><option>ペット用品</option><option>小動物</option><option>里親・保護</option><option>ドッグラン</option><option>ペット保険</option></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+    <span class="hdr__sel"><select name="search_cat3" aria-label="今の気分から選ぶ"><option>今の気分は？から選ぶ</option><option>Reset</option><option>健康チェック</option><option>おしゃれに</option><option>お泊まり</option><option>しつけ相談</option><option>初めて飼う</option><option>シニアケア</option><option>一緒にカフェ</option><option>ごはん選び</option><option>多頭飼い</option><option>小動物</option><option>お悩み相談</option><option>遊ばせたい</option><option>里親募集</option><option>駅近</option></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+    <button class="hdr__go" type="submit" data-act="search" aria-label="検索する"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.4-3.4"/></svg></button>
+  </form>
+  <a class="hdr__locate" href="#" data-act="locate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg><span>現在地検索</span></a>
+  <div class="hdr__icons">
+    <button class="hdr__ic hdr__ic--search" data-act="search" aria-label="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.4-3.4"/></svg></button>
+    <button class="hdr__ic hdr__ic--locate" data-act="locate" aria-label="現在地からさがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg></button>
+  </div>
+</header>
+<section class="hero" aria-label="メインビジュアル">
+  <h1 class="sr-only">バズ ペット（BUZZ PET）動画で、伝わる。 PVでお店の魅力を最大化</h1>
+  <img class="hero__bg" src="assets/photos/grooming-020.jpg" width="900" height="675" alt="" aria-hidden="true" fetchpriority="high">
+  <div class="hero__scrim" aria-hidden="true"></div>
+  <div class="hero__title" style="background-image:url('assets/photos/dog-000.jpg')" aria-hidden="true">動画で、伝わる。</div>
+  <p class="hero__sub">PVでお店の魅力を最大化</p>
+</section>
+<div class="strip" aria-hidden="true"><div class="strip__track"><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span><span>▶ おいしいPV</span><span>★ 話題のお店</span></div></div>
+<main id="main">
+<section class="section section--cream" aria-labelledby="h-pop">
+  <div class="wrap"><h2 class="mhead" id="h-pop" aria-label="導入事例は？">
+    <svg viewBox="0 0 597 168" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><filter id="rh0" x="-6%" y="-14%" width="112%" height="134%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></defs>
+      <path d="M84 140 C209 125 299 151 382 138 S525 149 525 135" fill="none" stroke="#ff7d1a" stroke-width="9" stroke-linecap="round" opacity=".95"/>
+      <text x="298.5" y="104" text-anchor="middle" letter-spacing="12" filter="url(#rh0)" fill="#1b1b1b" font-family="'Yusei Magic','Hiragino Maru Gothic ProN',sans-serif"><tspan font-size="66" rotate="-3" dy="0">導</tspan><tspan font-size="78" rotate="2" dy="-4">入</tspan><tspan font-size="62" rotate="-2" dy="3">事</tspan><tspan font-size="74" rotate="3" dy="-3">例</tspan><tspan font-size="68" rotate="-2" dy="4">は</tspan><tspan dx="12" dy="-4" fill="#3bb24a" font-size="86">？</tspan></text>
+    </svg></h2></div>
+  <div class="rail">
+    <button class="rail__nav prev" aria-label="前へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+    <div class="rail__track"><a class="vcard" href="#" data-demo aria-label="トリミング わんステップ（東京）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/grooming-021.jpg" width="900" height="667" alt="ふわふわトリミング / トリミング わんステップ" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 11.2万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">トリミング わんステップ</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="動物病院 そら（横浜）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/veterinary-025.jpg" width="900" height="900" alt="やさしい健康診断 / 動物病院 そら" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 8.1万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">動物病院 そら</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="ドッグカフェ もふ（大阪）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/dog-001.jpg" width="900" height="675" alt="看板犬とまったり / ドッグカフェ もふ" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 14.7万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">ドッグカフェ もふ</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="ペットショップ ぽち（名古屋）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/petshop-030.jpg" width="900" height="603" alt="初めての子に / ペットショップ ぽち" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 6.6万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">ペットショップ ぽち</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="猫カフェ ねむ（福岡）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/cat-005.jpg" width="900" height="720" alt="もこもこ猫さん / 猫カフェ ねむ" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 9.3万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">猫カフェ ねむ</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="dog school はな（札幌）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/puppy-010.jpg" width="900" height="675" alt="しつけ教室 / dog school はな" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 4.5万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">dog school はな</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="small zoo こてん（仙台）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/hamster-043.jpg" width="900" height="597" alt="小動物専門 / small zoo こてん" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 3.8万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">small zoo こてん</span><span class="vcard__more">MORE</span></div>
+  </a>
+<a class="vcard" href="#" data-demo aria-label="pet hotel なごみ（京都）のPV動画を見る">
+    <div class="vcard__media"><img src="assets/photos/animalhospital-053.jpg" width="900" height="540" alt="お泊まりケア / pet hotel なごみ" loading="lazy" decoding="async">
+      <span class="vcard__views">▶ 5.2万回</span>
+      <span class="vcard__play"><span></span></span>
+    </div>
+    <div class="vcard__cap"><span class="vcard__shop">pet hotel なごみ</span><span class="vcard__more">MORE</span></div>
+  </a></div>
+    <button class="rail__nav next" aria-label="次へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+</section>
+<section class="section mood" aria-labelledby="h-mood">
+  <div class="wrap"><h2 class="mhead" id="h-mood" aria-label="どんな課題？">
+    <svg viewBox="0 0 597 168" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><filter id="rh1" x="-6%" y="-14%" width="112%" height="134%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="18" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></defs>
+      <path d="M84 140 C209 125 299 151 382 138 S525 149 525 135" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".95"/>
+      <text x="298.5" y="104" text-anchor="middle" letter-spacing="12" filter="url(#rh1)" fill="#2a1800" font-family="'Yusei Magic','Hiragino Maru Gothic ProN',sans-serif"><tspan font-size="66" rotate="-3" dy="0">ど</tspan><tspan font-size="78" rotate="2" dy="-4">ん</tspan><tspan font-size="62" rotate="-2" dy="3">な</tspan><tspan font-size="74" rotate="3" dy="-3">課</tspan><tspan font-size="68" rotate="-2" dy="4">題</tspan><tspan dx="12" dy="-4" fill="#3bb24a" font-size="86">？</tspan></text>
+    </svg></h2><div class="mood__grid"><a class="scene" href="#" data-demo aria-label="今の気分: 健康チェック のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/veterinary-026.jpg" width="900" height="860" alt="健康チェック" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#c0612a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">HEALTH</text>
+  </svg></span>
+    <span class="scene__ja">健康チェック</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: おしゃれに のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/grooming-022.jpg" width="900" height="455" alt="おしゃれに" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#9e3b34"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">STYLE</text>
+  </svg></span>
+    <span class="scene__ja">おしゃれに</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: お泊まり のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/animalhospital-054.jpg" width="900" height="599" alt="お泊まり" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#5e7a44"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">STAY</text>
+  </svg></span>
+    <span class="scene__ja">お泊まり</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: しつけ相談 のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/dog-002.jpg" width="900" height="600" alt="しつけ相談" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#c79a3a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">TRAIN</text>
+  </svg></span>
+    <span class="scene__ja">しつけ相談</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 初めて飼う のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/puppy-011.jpg" width="900" height="624" alt="初めて飼う" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#3f7d77"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">NEW</text>
+  </svg></span>
+    <span class="scene__ja">初めて飼う</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: シニアケア のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/cat-006.jpg" width="900" height="651" alt="シニアケア" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#b5702a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">SENIOR</text>
+  </svg></span>
+    <span class="scene__ja">シニアケア</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 一緒にカフェ のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/dog-003.jpg" width="900" height="706" alt="一緒にカフェ" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#c0612a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">CAFE</text>
+  </svg></span>
+    <span class="scene__ja">一緒にカフェ</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: ごはん選び のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/petfood-048.jpg" width="900" height="675" alt="ごはん選び" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#9e3b34"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">FOOD</text>
+  </svg></span>
+    <span class="scene__ja">ごはん選び</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 多頭飼い のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/kitten-015.jpg" width="900" height="600" alt="多頭飼い" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#5e7a44"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">MULTI</text>
+  </svg></span>
+    <span class="scene__ja">多頭飼い</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 小動物 のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/hamster-044.jpg" width="900" height="597" alt="小動物" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#c79a3a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">SMALL</text>
+  </svg></span>
+    <span class="scene__ja">小動物</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: お悩み相談 のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/veterinary-027.jpg" width="900" height="675" alt="お悩み相談" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#3f7d77"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">CARE</text>
+  </svg></span>
+    <span class="scene__ja">お悩み相談</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 遊ばせたい のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/puppy-012.jpg" width="900" height="900" alt="遊ばせたい" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#b5702a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">PLAY</text>
+  </svg></span>
+    <span class="scene__ja">遊ばせたい</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 里親募集 のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/cat-007.jpg" width="900" height="601" alt="里親募集" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#c0612a"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">ADOPT</text>
+  </svg></span>
+    <span class="scene__ja">里親募集</span></a>
+<a class="scene" href="#" data-demo aria-label="今の気分: 駅近 のお店をさがす">
+    <span class="scene__shop"><img src="assets/photos/petshop-031.jpg" width="900" height="720" alt="駅近" loading="lazy" decoding="async"><svg class="scene__frame" viewBox="0 0 100 116" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="3" y="25" width="94" height="88" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="#9e3b34"/>
+    <path d="M50 2 L99 26 L1 26 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="50" cy="8" r="2.4" fill="#fff"/>
+    <rect x="17" y="31" width="66" height="14" rx="3" fill="#221700"/>
+    <text x="50" y="40.8" text-anchor="middle" font-family="'Yusei Magic',sans-serif" font-weight="700" font-size="7.5" fill="#fff" textLength="60" lengthAdjust="spacingAndGlyphs">STATION</text>
+  </svg></span>
+    <span class="scene__ja">駅近</span></a></div></div>
+</section>
+<section class="section section--cream" aria-labelledby="h-genre">
+  <div class="wrap"><h2 class="mhead" id="h-genre" aria-label="制作メニューは？">
+    <svg viewBox="0 0 758 168" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><filter id="rh2" x="-6%" y="-14%" width="112%" height="134%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="27" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></defs>
+      <path d="M106 140 C265 125 379 151 485 138 S667 149 667 135" fill="none" stroke="#ff7d1a" stroke-width="9" stroke-linecap="round" opacity=".95"/>
+      <text x="379" y="104" text-anchor="middle" letter-spacing="12" filter="url(#rh2)" fill="#1b1b1b" font-family="'Yusei Magic','Hiragino Maru Gothic ProN',sans-serif"><tspan font-size="66" rotate="-3" dy="0">制</tspan><tspan font-size="78" rotate="2" dy="-4">作</tspan><tspan font-size="62" rotate="-2" dy="3">メ</tspan><tspan font-size="74" rotate="3" dy="-3">ニ</tspan><tspan font-size="68" rotate="-2" dy="4">ュ</tspan><tspan font-size="76" rotate="2" dy="-3">ー</tspan><tspan font-size="64" rotate="-3" dy="2">は</tspan><tspan dx="12" dy="-2" fill="#3bb24a" font-size="86">？</tspan></text>
+    </svg></h2></div>
+  <div class="rail">
+    <button class="rail__nav prev" aria-label="前へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+    <div class="rail__track"><a class="gtile" href="#" data-demo aria-label="トリミング のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/grooming-023.jpg" width="900" height="900" alt="トリミング" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">トリミング</span></a>
+<a class="gtile" href="#" data-demo aria-label="動物病院 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/veterinary-028.jpg" width="900" height="600" alt="動物病院" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">動物病院</span></a>
+<a class="gtile" href="#" data-demo aria-label="ペットホテル のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/animalhospital-055.jpg" width="900" height="596" alt="ペットホテル" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">ペットホテル</span></a>
+<a class="gtile" href="#" data-demo aria-label="ドッグカフェ のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/dog-004.jpg" width="900" height="694" alt="ドッグカフェ" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">ドッグカフェ</span></a>
+<a class="gtile" href="#" data-demo aria-label="ペットショップ のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/petshop-032.jpg" width="900" height="900" alt="ペットショップ" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">ペットショップ</span></a>
+<a class="gtile" href="#" data-demo aria-label="しつけ教室 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="しつけ教室" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">しつけ教室</span></a>
+<a class="gtile" href="#" data-demo aria-label="猫カフェ のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/cat-008.jpg" width="900" height="600" alt="猫カフェ" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">猫カフェ</span></a>
+<a class="gtile" href="#" data-demo aria-label="ペット用品 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/petfood-049.jpg" width="900" height="600" alt="ペット用品" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">ペット用品</span></a>
+<a class="gtile" href="#" data-demo aria-label="小動物 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/hamster-045.jpg" width="900" height="637" alt="小動物" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">小動物</span></a>
+<a class="gtile" href="#" data-demo aria-label="里親・保護 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/kitten-016.jpg" width="900" height="600" alt="里親・保護" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">里親・保護</span></a>
+<a class="gtile" href="#" data-demo aria-label="ドッグラン のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/puppy-013.jpg" width="900" height="540" alt="ドッグラン" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">ドッグラン</span></a>
+<a class="gtile" href="#" data-demo aria-label="ペット保険 のお店をさがす">
+    <span class="gtile__media"><img src="assets/photos/rabbit-033.jpg" width="900" height="900" alt="ペット保険" loading="lazy" decoding="async"></span>
+    <span class="gtile__label">ペット保険</span></a></div>
+    <button class="rail__nav next" aria-label="次へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+</section>
+<section class="section news" aria-labelledby="h-news">
+  <div class="wrap"><h2 class="mhead" id="h-news" aria-label="バズペット NEWS？">
+    <svg viewBox="0 0 1006 168" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><filter id="rh3" x="-6%" y="-14%" width="112%" height="134%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="36" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></defs>
+      <path d="M141 140 C352 125 503 151 644 138 S885 149 885 135" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".95"/>
+      <text x="503" y="104" text-anchor="middle" letter-spacing="12" filter="url(#rh3)" fill="#2a1800" font-family="'Yusei Magic','Hiragino Maru Gothic ProN',sans-serif"><tspan font-size="66" rotate="-3" dy="0">バ</tspan><tspan font-size="78" rotate="2" dy="-4">ズ</tspan><tspan font-size="62" rotate="-2" dy="3">ペ</tspan><tspan font-size="74" rotate="3" dy="-3">ッ</tspan><tspan font-size="68" rotate="-2" dy="4">ト</tspan><tspan font-size="76" rotate="2" dy="-3"> </tspan><tspan font-size="64" rotate="-3" dy="2">N</tspan><tspan font-size="72" rotate="2" dy="-4">E</tspan><tspan font-size="66" rotate="-3" dy="0">W</tspan><tspan font-size="78" rotate="2" dy="-4">S</tspan><tspan dx="12" dy="4" fill="#3bb24a" font-size="86">？</tspan></text>
+    </svg></h2><div class="news__grid"><a class="ncard" href="#" data-demo aria-label="NEWS: 無添加おやつが人気">
+    <span class="ncard__media"><img src="assets/photos/petfood-050.jpg" width="900" height="600" alt="無添加おやつ" loading="lazy" decoding="async"><span class="ncard__news">NEWS</span></span>
+    <span class="ncard__tag" style="background:#2fb6a8">新作</span>
+    <span class="ncard__title">【無添加おやつ】が人気</span></a>
+<a class="ncard" href="#" data-demo aria-label="NEWS: ペット健康管理最新事情">
+    <span class="ncard__media"><img src="assets/photos/veterinary-029.jpg" width="900" height="798" alt="ペット健康管理" loading="lazy" decoding="async"><span class="ncard__news">NEWS</span></span>
+    <span class="ncard__tag" style="background:#1f8a7f">進化</span>
+    <span class="ncard__title">【ペット健康管理】最新事情</span></a>
+<a class="ncard" href="#" data-demo aria-label="NEWS: 猫の多頭飼いのコツ">
+    <span class="ncard__media"><img src="assets/photos/cat-009.jpg" width="900" height="900" alt="猫の多頭飼い" loading="lazy" decoding="async"><span class="ncard__news">NEWS</span></span>
+    <span class="ncard__tag" style="background:#2856a3">話題</span>
+    <span class="ncard__title">【猫の多頭飼い】のコツ</span></a>
+<a class="ncard" href="#" data-demo aria-label="NEWS: シニア犬の暮らし方">
+    <span class="ncard__media"><img src="assets/photos/dog-001.jpg" width="900" height="675" alt="シニア犬" loading="lazy" decoding="async"><span class="ncard__news">NEWS</span></span>
+    <span class="ncard__tag" style="background:#e8734a">ケア</span>
+    <span class="ncard__title">【シニア犬】の暮らし方</span></a></div></div>
+</section>
+<section class="section section--pink" aria-labelledby="h-post">
+  <div class="wrap"><h2 class="mhead" id="h-post" aria-label="お客様の声は？">
+    <svg viewBox="0 0 684 168" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <defs><filter id="rh4" x="-6%" y="-14%" width="112%" height="134%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="45" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4"/></filter></defs>
+      <path d="M96 140 C239 125 342 151 438 138 S602 149 602 135" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".95"/>
+      <text x="342" y="104" text-anchor="middle" letter-spacing="12" filter="url(#rh4)" fill="#7a1840" font-family="'Yusei Magic','Hiragino Maru Gothic ProN',sans-serif"><tspan font-size="66" rotate="-3" dy="0">お</tspan><tspan font-size="78" rotate="2" dy="-4">客</tspan><tspan font-size="62" rotate="-2" dy="3">様</tspan><tspan font-size="74" rotate="3" dy="-3">の</tspan><tspan font-size="68" rotate="-2" dy="4">声</tspan><tspan font-size="76" rotate="2" dy="-3">は</tspan><tspan dx="12" dy="3" fill="#e8734a" font-size="86">？</tspan></text>
+    </svg></h2></div>
+  <div class="rail">
+    <button class="rail__nav prev" aria-label="前へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+    <div class="rail__track"><a class="post" href="#" data-demo aria-label="札幌の投稿を見る">
+    <span class="post__media"><img src="assets/photos/grooming-024.jpg" width="900" height="807" alt="札幌 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">SAPPORO</span><span class="post__ja">札幌の人気投稿</span></span></a>
+<a class="post" href="#" data-demo aria-label="東京の投稿を見る">
+    <span class="post__media"><img src="assets/photos/veterinary-025.jpg" width="900" height="900" alt="東京 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">TOKYO</span><span class="post__ja">東京の人気投稿</span></span></a>
+<a class="post" href="#" data-demo aria-label="横浜の投稿を見る">
+    <span class="post__media"><img src="assets/photos/dog-002.jpg" width="900" height="600" alt="横浜 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">YOKOHAMA</span><span class="post__ja">横浜の人気投稿</span></span></a>
+<a class="post" href="#" data-demo aria-label="名古屋の投稿を見る">
+    <span class="post__media"><img src="assets/photos/petshop-030.jpg" width="900" height="603" alt="名古屋 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">NAGOYA</span><span class="post__ja">名古屋の人気投稿</span></span></a>
+<a class="post" href="#" data-demo aria-label="大阪の投稿を見る">
+    <span class="post__media"><img src="assets/photos/cat-005.jpg" width="900" height="720" alt="大阪 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">OSAKA</span><span class="post__ja">大阪の人気投稿</span></span></a>
+<a class="post" href="#" data-demo aria-label="福岡の投稿を見る">
+    <span class="post__media"><img src="assets/photos/puppy-014.jpg" width="900" height="900" alt="福岡 の投稿" loading="lazy" decoding="async">
+      <span class="post__ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="post__en">FUKUOKA</span><span class="post__ja">福岡の人気投稿</span></span></a></div>
+    <button class="rail__nav next" aria-label="次へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+</section>
+<section class="section section--dark insta" aria-labelledby="h-insta">
+  <div class="wrap"><h2 class="insta__head" id="h-insta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg><span>Instagram</span><b>@buzz_pet_pr</b></h2>
+  <div class="insta__grid"><a href="#" data-demo aria-label="Instagram 投稿 1"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 2"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 3"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 4"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 5"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 6"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 7"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 8"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 9"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 10"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 11"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a><a href="#" data-demo aria-label="Instagram 投稿 12"><img src="assets/photos/dog-000.jpg" width="900" height="675" alt="Instagram 投稿写真" loading="lazy" decoding="async"></a></div></div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot__main">
+    <div class="foot__brand"><span class="logo logo--foot"><span class="logo__txt"><b>バズ</b><b>ペット</b></span></span>
+      <p>。エリア・ジャンル・気分から、動画で“食べたい”が見つかるグルメポータル。</p></div>
+    <nav class="foot__nav" aria-label="フッターナビゲーション" style="display:contents"><div class="foot__col"><h4>バズ ペットについて</h4>
+    <ul><li><a href="#">サイト紹介</a></li><li><a href="#">掲載をご希望の方へ</a></li><li><a href="#">運営会社</a></li><li><a href="#">よくある質問</a></li></ul></div>
+<div class="foot__col"><h4>さがす</h4>
+    <ul><li><a href="#">エリアから</a></li><li><a href="#">ジャンルから</a></li><li><a href="#">今の気分から</a></li><li><a href="#">人気の動画</a></li></ul></div>
+<div class="foot__col"><h4>サポート</h4>
+    <ul><li><a href="#">利用規約</a></li><li><a href="#">プライバシーポリシー</a></li><li><a href="#">お問い合わせ</a></li></ul></div></nav>
+  </div>
+  <a class="foot__top" href="#top">PAGE TOP ▲</a>
+  <div class="foot__bar">© 2026 BUZZ PET (demo). クリーンルーム再現・架空データ。</div>
+</footer>
+<button class="totop" aria-label="ページ上部へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 6-6 6 6"/></svg></button>
+<script src="app.js" defer></script>
+</body>
+</html>
